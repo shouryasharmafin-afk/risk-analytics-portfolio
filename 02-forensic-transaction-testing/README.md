@@ -2,7 +2,7 @@
 
 **Data:** 2,501 synthetic payments (about ₹17.3 crore) made between April 2025 and March 2026, with 157 vendors and 80 employees in the master data. Meridian Components is a fictional company.
 
-**File:** `Meridian_Analysis_Corrected.xlsx` (payments, vendors, employees, approval policy, test log, pivots, Benford's law test, scorecard, control findings).
+**File:** `Meridian_Analysis.xlsx` (payments, vendors, employees, approval policy, test log, pivots, Benford's law test, scorecard, control findings).
 
 **Tests run:** duplicate invoices, same amount and date with different invoice numbers, payments just under the ₹50,000 approval limit, round amounts, weekend payments, payments before a vendor was onboarded, vendor bank accounts that match employee accounts, the same person approving and posting, and first-digit (Benford) patterns.
 
