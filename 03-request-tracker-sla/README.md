@@ -1,5 +1,7 @@
 # Request Tracker with SLA Monitoring
 
+![Request Tracker dashboard](dashboard.png)
+
 **Data:** 400 synthetic requests raised between 3 Aug and 26 Oct 2026 (on-boarding, off-boarding, access changes, documentation updates and ad hoc requests), handled by 6 analysts. The source file is `requests_data.csv`.
 
 **Files**
@@ -7,6 +9,7 @@
 - `Request_Tracker_SLA.pbix`: Power BI version with 8 DAX measures. Page 1 is the dashboard (a KPI card, 4 charts, 3 slicers and an analyst table); page 2 is the check page with the seven figures reconciled to Excel. It loads only valid records. The file path in Power Query points to a local folder, so change the source to your copy of `requests_data.csv` to refresh it.
 - `requests_data.csv`: the raw synthetic data, 400 rows and 17 columns.
 - `dax_measures.md`: the DAX measures used in the dashboard.
+- `dashboard.png`: screenshot of the Power BI dashboard.
 
 **What it does:** flags duplicates and missing values (400 rows to 390 valid), tests the SLA logic on 12 hand-checked cases (all pass), and reports SLA compliance by priority and request type.
 
